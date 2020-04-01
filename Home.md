@@ -1,1 +1,1 @@
-Welcome to the angular2_theory_tutorial wiki!
+See a short summary on the course at https://d-grafova.gitbook.io/technology-documentations/
