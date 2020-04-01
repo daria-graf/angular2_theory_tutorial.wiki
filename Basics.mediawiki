@@ -7,13 +7,16 @@
 
 HTML
 
-`<h1>{{ title }}</h1>`
-<img src="{{itemImageUrl}}">
+`<h1>{{ title }}</h1>
+
+<img src="{{itemImageUrl}}">`
 
 TS
 
 `export class PropertyBindingComponent {
+
   title: string = "Angular Basics";
+
   itemImageUrl: string = "./app/logo.png";
  ...
 }`
